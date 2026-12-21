@@ -24,4 +24,28 @@ Before touching a terminal, write down:
 - Kubernetes was created to solve these container management challenges through container orchestration.
 - It automates the deployment, scaling, networking and management of containerized applications.
 
-      
+                           Docker Single host example
+      ┌─────────────┐           ┌─────────────┐           ┌─────────────┐        
+      │ Container 1 │           │ Container 2 │           │ Container 3 │    
+      └─────────────┘           └─────────────┘           └─────────────┘
+                                   Server 1
+
+
+                            Kubernetes Control Plane
+                                      |
+                                      |
+      ┌─────────────┐           ┌─────────────┐           ┌─────────────┐        
+      │ Node 1      │           │ Node 2      │           │ Node 3      │    
+      |  |C| |C|    |           |  |C|  |C|   |           |  |C|   |C|  |
+      └─────────────┘           └─────────────┘           └─────────────┘
+      C = Container running inside a Kubernetes pod.
+
+
+Feature	Docker alone	Kubernetes
+Container creation	Yes	Uses container runtimes
+Multi-server management	Not natively	Automated
+Scaling	Manual	Manual or automatic
+Self-healing	Basic restart policies	Automatic workload recovery
+Load balancing	Requires additional setup	Built-in service mechanisms
+Rolling updates	Requires additional tooling	Supported
+Container scheduling	Manual host selection	Automated
