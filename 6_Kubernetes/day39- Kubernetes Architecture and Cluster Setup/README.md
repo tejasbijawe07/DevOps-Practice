@@ -11,3 +11,7 @@ Before touching a terminal, write down:
 - Why was Kubernetes created? What problem does it solve that Docker alone cannot?
 - Who created Kubernetes and what was it inspired by?
 - What does the name "Kubernetes" mean?
+
+
+1. Why was Kubernetes created?
+Docker makes it easy to build, package and run applications inside containers. However, when applications grow and hundreds of containers need to run across multiple servers, managing them manually becomes difficult.
