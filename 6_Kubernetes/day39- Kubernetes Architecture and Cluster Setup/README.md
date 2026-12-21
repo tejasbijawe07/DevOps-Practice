@@ -53,11 +53,10 @@ Before touching a terminal, write down:
 
 ---
 
-### When you investigate a pod in CrashLoopBackOff, analyse container logs, monitor deployments or check pod health in OpenShift, you are working with a platform built on Kubernetes.
-
 ### What is Kubernetes and why do we need it?
 - Kubernetes is an open-source container orchestration platform originally developed by Google and inspired by its internal cluster management system, Borg.
 - It automates the deployment, scaling and management of containerized applications across multiple servers. It provides features such as self-healing, load balancing, service discovery, automated scheduling and rolling updates, helping organizations run applications reliably at scale.
+- When we investigate a pod in CrashLoopBackOff, analyse container logs, monitor deployments or check pod health in OpenShift, we are working with a platform built on Kubernetes
 - Docker helps us build and run containers. Kubernetes helps us orchestrate and manage containerized workloads at scale.
 
 ---
